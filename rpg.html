@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shattered Vale — Text RPG — Retro Game Hub</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="rpg.css">
+</head>
+<body>
+<div class="game-page">
+  <a class="back-link" href="index.html">&larr; Back to Hub</a>
+  <h1>Shattered Vale</h1>
+
+  <div class="hud" id="statsBar">
+    <div><span class="label">HP</span><span id="hpStat">-</span></div>
+    <div><span class="label">MP</span><span id="mpStat">-</span></div>
+    <div><span class="label">ATK</span><span id="atkStat">-</span></div>
+    <div><span class="label">DEF</span><span id="defStat">-</span></div>
+    <div><span class="label">Potions</span><span id="potStat">-</span></div>
+    <div><span class="label">Gold</span><span id="goldStat">-</span></div>
+  </div>
+
+  <div class="rpg-frame">
+    <div class="rpg-log" id="log"></div>
+    <div class="rpg-choices" id="choices"></div>
+  </div>
+
+  <button class="btn" id="restartBtn">Restart Story</button>
+</div>
+
+<script src="rpg.js"></script>
+</body>
+</html>

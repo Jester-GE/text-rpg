@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tetris — Retro Game Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-page">
+  <a class="back-link" href="index.html">&larr; Back to Hub</a>
+  <h1>Tetris</h1>
+
+  <div class="hud">
+    <div><span class="label">Score</span><span id="score">0</span></div>
+    <div><span class="label">Lines</span><span id="lines">0</span></div>
+    <div><span class="label">Level</span><span id="level">1</span></div>
+  </div>
+
+  <div style="display:flex; gap:18px; align-items:flex-start;">
+    <canvas id="board" width="240" height="480"></canvas>
+    <div style="display:flex; flex-direction:column; gap:12px; align-items:center;">
+      <div>
+        <div class="label" style="color:var(--muted); font-size:0.85rem; margin-bottom:6px;">Next</div>
+        <canvas id="next" width="96" height="96"></canvas>
+      </div>
+      <button class="btn" id="pauseBtn">Pause</button>
+    </div>
+  </div>
+
+  <div class="overlay-msg" id="msg"></div>
+
+  <p class="controls-hint">
+    ← → move · ↓ soft drop · ↑ or X rotate clockwise · Z rotate counter-clockwise · Space hard drop · P pause
+  </p>
+</div>
+
+<script src="tetris.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+.rpg-frame {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rpg-log {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 22px;
+  min-height: 180px;
+  line-height: 1.55;
+  font-size: 1.02rem;
+  white-space: pre-wrap;
+}
+
+.rpg-log .tag {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.rpg-log .combat-line {
+  color: var(--accent3);
+}
+
+.rpg-log .bad-line {
+  color: var(--accent2);
+}
+
+.rpg-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rpg-choice-btn {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 12px 16px;
+  border-radius: 10px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.98rem;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.rpg-choice-btn:hover {
+  border-color: var(--accent);
+  transform: translateX(3px);
+}
+
+.rpg-choice-btn .hint {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 3px;
+}
+
+#statsBar {
+  flex-wrap: wrap;
+  justify-content: center;
+}

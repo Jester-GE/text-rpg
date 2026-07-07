@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic-Tac-Toe — Retro Game Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-page">
+  <a class="back-link" href="index.html">&larr; Back to Hub</a>
+  <h1>Tic-Tac-Toe</h1>
+
+  <div class="mode-select">
+    <button id="mode2p" class="active">2 Players</button>
+    <button id="modeCPU">Vs Computer</button>
+  </div>
+
+  <div class="hud">
+    <div><span class="label">X wins</span><span id="xWins">0</span></div>
+    <div><span class="label">O wins</span><span id="oWins">0</span></div>
+    <div><span class="label">Draws</span><span id="draws">0</span></div>
+  </div>
+
+  <div class="ttt-board" id="board"></div>
+
+  <div class="overlay-msg" id="msg">X's turn</div>
+
+  <button class="btn" id="resetBtn">New Round</button>
+</div>
+
+<script src="tictactoe.js"></script>
+</body>
+</html>
